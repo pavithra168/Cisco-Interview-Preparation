@@ -1,7 +1,6 @@
-# Cisco-Interview-Preparation
+# Cisco-Interview-Preparation🚀
 Python solutions to coding problems from Cisco interview preparation.
 
-# Cisco Interview Preparation 🚀
 
 This repository contains my Python solutions to coding
 problems listed in GeeksforGeeks Cisco Interview Preparation.
