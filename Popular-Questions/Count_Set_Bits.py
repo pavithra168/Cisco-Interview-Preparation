@@ -1,3 +1,6 @@
+#Given a positive integer n. Return the count of set bits in its binary equivalent.
+
+
 class Solution:
     def setBits(self, n):
         # code here
